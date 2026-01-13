@@ -1,0 +1,15 @@
+C:\programiranjeVSS\PrviApp\PrviApp\bin\Debug\net8.0\PrviApp.exe
+C:\programiranjeVSS\PrviApp\PrviApp\bin\Debug\net8.0\PrviApp.deps.json
+C:\programiranjeVSS\PrviApp\PrviApp\bin\Debug\net8.0\PrviApp.runtimeconfig.json
+C:\programiranjeVSS\PrviApp\PrviApp\bin\Debug\net8.0\PrviApp.dll
+C:\programiranjeVSS\PrviApp\PrviApp\bin\Debug\net8.0\PrviApp.pdb
+C:\programiranjeVSS\PrviApp\PrviApp\obj\Debug\net8.0\PrviApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\programiranjeVSS\PrviApp\PrviApp\obj\Debug\net8.0\PrviApp.AssemblyInfoInputs.cache
+C:\programiranjeVSS\PrviApp\PrviApp\obj\Debug\net8.0\PrviApp.AssemblyInfo.cs
+C:\programiranjeVSS\PrviApp\PrviApp\obj\Debug\net8.0\PrviApp.csproj.CoreCompileInputs.cache
+C:\programiranjeVSS\PrviApp\PrviApp\obj\Debug\net8.0\PrviApp.sourcelink.json
+C:\programiranjeVSS\PrviApp\PrviApp\obj\Debug\net8.0\PrviApp.dll
+C:\programiranjeVSS\PrviApp\PrviApp\obj\Debug\net8.0\refint\PrviApp.dll
+C:\programiranjeVSS\PrviApp\PrviApp\obj\Debug\net8.0\PrviApp.pdb
+C:\programiranjeVSS\PrviApp\PrviApp\obj\Debug\net8.0\PrviApp.genruntimeconfig.cache
+C:\programiranjeVSS\PrviApp\PrviApp\obj\Debug\net8.0\ref\PrviApp.dll

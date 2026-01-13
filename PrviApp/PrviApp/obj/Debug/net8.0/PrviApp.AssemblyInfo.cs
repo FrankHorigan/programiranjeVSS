@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PrviApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+669c77995d089ad2af49f1ba460b82a81fd301b4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5597ca6549df33a0617170a3a866a32d822ed7d0")]
 [assembly: System.Reflection.AssemblyProductAttribute("PrviApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PrviApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
